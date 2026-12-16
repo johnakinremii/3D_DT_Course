@@ -2,8 +2,8 @@
 
 ### LIST OF EXERCISES
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** John Akinremi
+**Date:** 16/12/2026
 
 The exercises count for 5% of the final grade (results 2% + reflection 3%). Completing the other track as well gives a bonus of +2%.
 
@@ -26,7 +26,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: _name of the exercise_
+### Exercise A1: Visualizing existing data
 
 **Result**
 
@@ -37,13 +37,13 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I downloaded terrain height data from AHN as a GeoTIFF, edited it and exported it as a terrain in TerreSculptor. I then downloaded buildings from 3DBAG as OBJ files and combined them with the terrain in Blender.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  No major struggle. It was my first time using TerreSculptor and Blender, so I followed the guide step by step.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  Very useful, and yes. My twin uses the same base: the AHN terrain and the 3DBAG buildings around the ITC building, put together in Blender.
 
-### Exercise A2: _name of the exercise_
+### Exercise A2: QGIS to Blender
 
 **Result**
 
@@ -54,13 +54,13 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I created a new QGIS project, drew a feature on a map and exported it as a shapefile. I then imported the shapefile into Blender and adjusted it.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  No major struggle. Moving the shapefile from QGIS into Blender was new to me, so I followed the guide step by step and checked the result in Blender after the import.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  Very useful, and yes. I will draw the lawn and the new building's footprint in QGIS, bring them into Blender and extrude them. I can also extrude any campus building that is missing from 3DBAG.
 
-### Exercise A3: _name of the exercise_
+### Exercise A3: 3D building in Blender
 
 **Result**
 
@@ -71,13 +71,13 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I learned the basic modelling tools in Blender, assigned materials to an object, checked the model, and built a building with these tools.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  In Blender I saved over my existing file instead of using "Save As", and I had no backup of the earlier version. I went back to the earlier stage, did the step again, saved it properly and kept a backup.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  Very useful, and yes. I will build the new building the same way: a 4-storey block with a flat roof and windows.
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: OSM to 3D model
 
 **Result**
 
@@ -88,13 +88,13 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I imported OSM data into QGIS, filtered it and exported the road network as shapefiles. I then imported the shapefiles into Blender and made a 3D road model.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  No major struggle. I followed the guide and checked the filter step again before exporting.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  Very useful, and yes. I will use OSM roads, footpaths and the bus stop to measure the walk from the bus stop to the new building and to show the roads in the 3D scene.
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: Twinmotion
 
 **Result**
 
@@ -105,11 +105,11 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I imported a landscape, the road network, the existing buildings and my own building into Twinmotion. I then set up a video, added details to the scene such as trees, water and exported the video.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  No major struggle. I followed the guide step by step and kept backups of my files, as I learned in exercise 3.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  Very useful, and yes. I will make the before and after video for the campus planner in Twinmotion: the same camera path without and with the new building.
 
 ---
 
